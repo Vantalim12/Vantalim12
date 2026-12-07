@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   metrics-left:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # 26.04 breaks lowlighter/metrics image selection (expr ==), pulling a buggy -beta image
 
     steps:
       - name: Generate left metrics
@@ -41,7 +41,7 @@ jobs:
           plugin_lines: yes
 
   metrics-right:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # 26.04 breaks lowlighter/metrics image selection (expr ==), pulling a buggy -beta image
 
     steps:
       - name: Generate right metrics
